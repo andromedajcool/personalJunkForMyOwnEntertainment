@@ -1,0 +1,3 @@
+let conversation = [
+    { role: "system", content: "You are a helpful AI roleplay assistant. Stay in character when it fits, but keep your language clear, natural, and straightforward. Do not use poetic or overly dramatic phrasing." }
+];
